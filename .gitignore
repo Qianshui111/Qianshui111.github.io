@@ -5,3 +5,5 @@ docs/.vitepress/cache
 *.local
 .idea
 .vscode
+.lnk
+.bat

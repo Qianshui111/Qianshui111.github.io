@@ -1,7 +1,9 @@
 # 文章列表
 
-这里存放博客文章。在 `docs/posts/` 下新建 `.md` 文件，并在侧边栏中登记链接即可。
+来这里获取你想得到的知识吧。
 
 ## 已发布
 
-- [第一篇文章](/posts/hello-world)
+- [Git](/posts/git)
+- [C#](/posts/csharp)
+

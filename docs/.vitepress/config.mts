@@ -11,6 +11,11 @@ export default defineConfig({
   cleanUrls: true,
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
+    outline: {
+      label: '本页目录',
+      level: [2, 3] // 同时显示 ## 和 ###
+    },
+
     nav: [
       { text: 'Home', link: '/' },
       { text: 'Examples', link: '/markdown-examples' },
@@ -28,7 +33,9 @@ export default defineConfig({
       {
         text: 'Posts',
         items: [
-          { text: '第一篇文章', link: '/posts/hello-world' }
+          { text: 'Git', link: '/posts/git' },
+          { text: 'C#', link: '/posts/csharp' },
+          { text: 'Markdown', link: '/posts/Markdown' }
         ]
       }
     ],

@@ -3,9 +3,9 @@
 layout: home
 
 hero:
-  name: "wls-blog"
-  text: "wls's blog - help you help me"
-  tagline: 记录学习与实践，静态站点 · GitHub Pages 自动部署
+  name: "wls's blog"
+  text: "-教学相长也"
+  tagline: 记录学习与实践
   actions:
     - theme: brand
       text: 阅读文章
