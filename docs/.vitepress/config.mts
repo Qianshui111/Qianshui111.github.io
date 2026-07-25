@@ -33,8 +33,10 @@ export default defineConfig({
       {
         text: 'Posts',
         items: [
+          { text: 'C++', link: '/posts/cplus' },
           { text: 'Git', link: '/posts/git' },
           { text: 'C#', link: '/posts/csharp' },
+ 	  { text: 'Math', link: '/posts/math' },
           { text: 'Markdown', link: '/posts/Markdown' }
         ]
       }
