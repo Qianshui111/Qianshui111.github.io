@@ -6,6 +6,8 @@
 
 [C++ / 在线方法查询](https://devdocs.io/cpp/string/byte/memset)
 
+[cppreference.com](https://zh.cppreference.com/首页)
+
 :::
 
 ### 使用 VSCode 构建 Cmake 程序 
